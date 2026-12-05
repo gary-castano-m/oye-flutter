@@ -26,12 +26,12 @@ gasto, y el **acelerómetro**, para recargar la lista al agitar el celular.
 | Asignatura | Desarrollo de Apps · Universidad de Cartagena |
 | Ejercicio asignado | 6 · Gastos |
 | Actividad | Corte 4: framework o tecnología libre · **Flutter (Dart)** |
-| APK | [`apk/oye-flutter.apk`](apk/oye-flutter.apk) |
+| APK firmado (release) | [`apk/oye-flutter.apk`](apk/oye-flutter.apk) · [descarga directa](https://github.com/gary-castano-m/oye-flutter/raw/main/apk/oye-flutter.apk) |
 | API REST en producción | https://oye-api-j5l4.onrender.com |
 | Documentación de la API (Swagger) | https://oye-api-j5l4.onrender.com/swagger-ui/index.html |
 | Repositorio del backend | https://github.com/gary-castano-m/users-management-spring-boot-hexagonal-ddd |
 | Versión nativa del Corte 3 (para comparar) | https://github.com/gary-castano-m/oye-android |
-| Videos de sustentación | [Videos en YouTube](#videos-de-sustentación) |
+| Videos de sustentación | [Video 1](https://youtu.be/RA_KIW0zdb8) · [Video 2](https://youtu.be/nzjuhqZE6xg) · [Video 3](https://youtu.be/9NgnSQC3wjY) · [Video 4](https://youtu.be/_Ng2xCqbzG0) ([detalle](#videos-de-sustentación)) |
 
 > La API corre en el plan gratuito de Render. Si lleva un rato sin uso, la primera petición tarda
 > hasta un minuto mientras el servidor despierta. La app lo tiene en cuenta: el splash hace esa
@@ -43,7 +43,10 @@ gasto, y el **acelerómetro**, para recargar la lista al agitar el celular.
 
 | # | Video | Enlace |
 |:-:|---|---|
-| 1 | *(se agrega al publicar los videos)* | — |
+| 1 | De Java a Flutter: ¿qué es Oye!? y por qué Flutter | [https://youtu.be/RA_KIW0zdb8](https://youtu.be/RA_KIW0zdb8) |
+| 2 | Introducción a Dart: diferencias con Java y por qué sirve para móviles | [https://youtu.be/nzjuhqZE6xg](https://youtu.be/nzjuhqZE6xg) |
+| 3 | La arquitectura, los dos sensores y las pruebas | [https://youtu.be/9NgnSQC3wjY](https://youtu.be/9NgnSQC3wjY) |
+| 4 | La app en acción y el Corte 3 frente al Corte 4 | [https://youtu.be/_Ng2xCqbzG0](https://youtu.be/_Ng2xCqbzG0) |
 
 ---
 
@@ -465,6 +468,7 @@ Cada funcionalidad se hizo en su propia rama y entró a `main` por Pull Request.
 | #5 | `feat/reportes` | Los cuatro reportes parametrizados |
 | #6 | `feat/identidad-apk` | Ícono, splash nativo, español, firma y APK |
 | #7 | `docs/readme` | Este README |
+| #8 | `docs/enlace-videos` | Enlaces de los videos de sustentación y descarga directa del APK |
 
 ---
 
